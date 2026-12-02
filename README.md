@@ -28,16 +28,12 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 |---|---|---|
 | `C_بايت` | `ctypes.c_byte` | دالة |
 | `C_حرف` | `ctypes.c_char` | دالة |
-| `C_حقل` | `ctypes.CField` | دالة |
 | `C_صحيح_غير_سالب` | `ctypes.c_uint` | دالة |
 | `C_عائم` | `ctypes.c_float` | دالة |
-| `C_عائم_مركّب` | `ctypes.c_float_complex` | دالة |
 | `C_عائم_مضاعف` | `ctypes.c_longdouble` | دالة |
-| `C_عائم_مضاعف_مركّب` | `ctypes.c_longdouble_complex` | دالة |
 | `C_محرف_عريض` | `ctypes.c_wchar` | دالة |
 | `C_محرف_عريض_P` | `ctypes.c_wchar_p` | دالة |
 | `C_مزدوج` | `ctypes.c_double` | دالة |
-| `C_مزدوج_مركّب` | `ctypes.c_double_complex` | دالة |
 | `C_منطقي` | `ctypes.c_bool` | دالة |
 | `HTML_تمثيل` | `pydoc.HTMLRepr` | دالة |
 | `HTML_توثيق` | `pydoc.HTMLDoc` | دالة |
@@ -70,7 +66,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `pidfd_أرسل_إشارة` | `signal.pidfd_send_signal` | دالة |
 | `آمن_تمثيل` | `unittest.mock.safe_repr` | دالة |
 | `أب_عالج` | `multiprocessing.parent_process` | دالة |
-| `أبطِل_ذاكرة_مؤقتة` | `platform.invalidate_caches` | دالة |
 | `أدخل_نص` | `readline.insert_text` | دالة |
 | `أرشيف_مضغوط_تطبيق_خطأ` | `zipapp.ZipAppError` | دالة |
 | `أساس` | `unittest.mock.Base` | دالة |
@@ -98,7 +93,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `أعيد_العرض` | `readline.redisplay` | دالة |
 | `أقنعة_الإشارات` | `signal.Sigmasks` | دالة |
 | `أنبوب` | `multiprocessing.Pipe` | دالة |
-| `أندرويد_إصدار` | `platform.AndroidVer` | دالة |
 | `أنشئ` | `venv.create` | دالة |
 | `أنشئ_مخطط_تلقائي` | `unittest.mock.create_autospec` | دالة |
 | `أوقف_يستمع` | `logging.config.stopListening` | دالة |
@@ -106,7 +100,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `إثقال` | `typing.overload` | دالة |
 | `إجابة_تحدٍّ` | `multiprocessing.connection.answer_challenge` | دالة |
 | `إدخال_إخراج` | `typing.IO` | دالة |
-| `إدخال_إخراج_إصدار` | `platform.ios_ver` | دالة |
 | `إشارات` | `signal.Signals` | دالة |
 | `إشارة_مرور` | `multiprocessing.Semaphore` | دالة |
 | `إشارة_مرور_اقفل` | `multiprocessing.synchronize.SemLock` | دالة |
@@ -114,13 +107,10 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `إصدار_بايثون` | `platform.python_version` | دالة |
 | `إقلاع` | `ensurepip.bootstrap` | دالة |
 | `اتصال_غلاف` | `multiprocessing.connection.ConnectionWrapper` | دالة |
-| `اجعل_تفعيل_حرفي` | `tty.cfmakecbreak` | دالة |
-| `اجعل_خام` | `tty.cfmakeraw` | دالة |
 | `احذف_المسارات_المكررة` | `site.removeduppaths` | دالة |
 | `احذف_المعرف` | `pydoc.stripid` | دالة |
 | `احذف_سجل_عنصر` | `readline.remove_history_item` | دالة |
 | `احذف_معالج` | `unittest.removeHandler` | دالة |
-| `احصل_أصلي_أسس` | `types.get_original_bases` | دالة |
 | `احصل_إثقال` | `typing.get_overloads` | دالة |
 | `احصل_إعداد_H_اسم_ملف` | `sysconfig.get_config_h_filename` | دالة |
 | `احصل_إعداد_متغير` | `sysconfig.get_config_var` | دالة |
@@ -131,7 +121,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `احصل_افتراضي_مخطط` | `sysconfig.get_default_scheme` | دالة |
 | `احصل_بايثون_إصدار` | `sysconfig.get_python_version` | دالة |
 | `احصل_بداية_الفهرس` | `readline.get_begidx` | دالة |
-| `احصل_بروتوكول_أعضاء` | `typing.get_protocol_members` | دالة |
 | `احصل_بيانات` | `pkgutil.get_data` | دالة |
 | `احصل_حالي_سجل_طول` | `readline.get_current_history_length` | دالة |
 | `احصل_سجل_سجل_مصنع` | `logging.getLogRecordFactory` | دالة |
@@ -153,7 +142,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `احصل_على_قاعدة_المستخدم` | `site.getuserbase` | دالة |
 | `احصل_على_مسجّل` | `logging.getLogger` | دالة |
 | `احصل_على_معالج_الإشارة` | `signal.getsignal` | دالة |
-| `احصل_على_ملف_السجل` | `site.gethistoryfile` | دالة |
 | `احصل_كل_ابدأ_دوال` | `multiprocessing.get_all_start_methods` | دالة |
 | `احصل_مخطط_أسماء` | `sysconfig.get_scheme_names` | دالة |
 | `احصل_مسار` | `sysconfig.get_path` | دالة |
@@ -163,8 +151,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `احصل_مستوى_اسم` | `logging.getLevelName` | دالة |
 | `احصل_مسجّل` | `multiprocessing.get_logger` | دالة |
 | `احصل_مسجّل_صنف` | `logging.getLoggerClass` | دالة |
-| `احصل_معالج_أسماء` | `logging.getHandlerNames` | دالة |
-| `احصل_معالج_بواسطة_اسم` | `logging.getHandlerByName` | دالة |
 | `احصل_معطيات` | `typing.get_args` | دالة |
 | `احصل_مفسّر` | `zipapp.get_interpreter` | دالة |
 | `احصل_مفضّل_مخطط` | `sysconfig.get_preferred_scheme` | دالة |
@@ -241,8 +227,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `بيئة_باني` | `venv.EnvBuilder` | دالة |
 | `تأكد_مستحيل` | `typing.assert_never` | دالة |
 | `تثبيت_pip_إصدار` | `ensurepip.version` | دالة |
-| `تثبيت_pip_سياق_فارغ` | `ensurepip.nullcontext` | دالة |
-| `تجاوز` | `typing.override` | دالة |
 | `تجاوز_اختبر` | `unittest.SkipTest` | دالة |
 | `تجوّل_حزم` | `pkgutil.walk_packages` | دالة |
 | `تحكم_إدخال` | `fcntl.ioctl` | دالة |
@@ -255,8 +239,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `تحويل_مزيج` | `logging.config.ConvertingMixin` | دالة |
 | `تخزين_مؤقت_معالج` | `logging.handlers.BufferingHandler` | دالة |
 | `تخزين_مؤقت_مُنسّق` | `logging.BufferingFormatter` | دالة |
-| `ترابط_مزيج` | `unittest.mock.ThreadingMixin` | دالة |
-| `ترابط_وهمي` | `unittest.mock.ThreadingMock` | دالة |
 | `تزامن_مستقبلات_غير_صالح_حالة_خطأ` | `concurrent.futures.InvalidStateError` | دالة |
 | `تسجيل_إعداد_استمع` | `logging.config.listen` | دالة |
 | `تسجيل_إعداد_تحويل_قائمة` | `logging.config.ConvertingList` | دالة |
@@ -272,7 +254,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `تطبيق_مضغوط_رئيسي` | `zipapp.main` | دالة |
 | `تعداد_تحقق_2` | `enum.verify` | دالة |
 | `تعداد_ثنائي` | `enum.bin` | دالة |
-| `تعداد_قاموس` | `enum.EnumDict` | دالة |
 | `تفرّع` | `pty.fork` | دالة |
 | `تلقائي_وكيل` | `multiprocessing.managers.AutoProxy` | دالة |
 | `تمثيل_تعداد` | `enum.ReprEnum` | دالة |
@@ -326,7 +307,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `زمن_التشغيل_قابل_للتحديد` | `typing.runtime_checkable` | دالة |
 | `سجل_2` | `logging.LogRecord` | دالة |
 | `سجل_إلى_خطأ_قياسي` | `multiprocessing.log_to_stderr` | دالة |
-| `سجّل_سطر_قراءة` | `site.register_readline` | دالة |
 | `سجّل_نتيجة` | `unittest.registerResult` | دالة |
 | `سحري_مزيج` | `unittest.mock.MagicMixin` | دالة |
 | `سحري_وكيل` | `unittest.mock.MagicProxy` | دالة |
@@ -365,7 +345,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `عام_بسيط` | `pkgutil.simplegeneric` | دالة |
 | `عام_دوال` | `multiprocessing.managers.public_methods` | دالة |
 | `عدم_معالج` | `logging.NullHandler` | دالة |
-| `عرض_ذاكرة_عند` | `ctypes.memoryview_at` | دالة |
 | `عضو` | `enum.member` | دالة |
 | `علامة_حدّ` | `enum.FlagBoundary` | دالة |
 | `عملية_2` | `multiprocessing.Process` | دالة |
@@ -391,7 +370,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `عيّن_مؤشر_نوع` | `ctypes.SetPointerType` | دالة |
 | `عيّن_مُكمل` | `readline.set_completer` | دالة |
 | `عيّن_مُكمل_محددات` | `readline.set_completer_delims` | دالة |
-| `عيّن_وكيل` | `multiprocessing.managers.SetProxy` | دالة |
 | `غير_صالح_مواصفة_خطأ` | `unittest.mock.InvalidSpecError` | دالة |
 | `غير_عضو` | `enum.nonmember` | دالة |
 | `غير_قابل_للاستدعاء_سحري_وهمي` | `unittest.mock.NonCallableMagicMock` | دالة |
@@ -412,7 +390,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `قفل_نطاق` | `fcntl.lockf` | دالة |
 | `قيمة_مشتركة_2` | `multiprocessing.Value` | دالة |
 | `قيمة_وكيل` | `multiprocessing.managers.ValueProxy` | دالة |
-| `قيّم_إلى_الأمام_مرجع` | `typing.evaluate_forward_ref` | دالة |
 | `كبير_ترتيب_البايتات_اتحاد` | `ctypes.BigEndianUnion` | دالة |
 | `كبير_ترتيب_البايتات_بنية` | `ctypes.BigEndianStructure` | دالة |
 | `كتابة_أخير_2` | `typing.final` | دالة |
@@ -482,7 +459,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `معامل_مواصفة_معطيات` | `typing.ParamSpecArgs` | دالة |
 | `معمارية` | `platform.architecture` | دالة |
 | `معمارية_الجهاز` | `platform.machine` | دالة |
-| `مفسّر_مجموعة_منفّذ` | `concurrent.futures.InterpreterPoolExecutor` | دالة |
 | `مقبس_عميل` | `multiprocessing.connection.SocketClient` | دالة |
 | `مقبس_مُستمع` | `multiprocessing.connection.SocketListener` | دالة |
 | `مكتبات_خارجية_أنواع_ويندوز_رسالة` | `ctypes.wintypes.MSG` | دالة |
@@ -500,7 +476,6 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `مكسور_منفّذ` | `concurrent.futures.BrokenExecutor` | دالة |
 | `ملف_إعداد` | `logging.config.fileConfig` | دالة |
 | `ملف_وقت` | `ctypes.wintypes.FILETIME` | دالة |
-| `منصة_أندرويد_إصدار` | `platform.android_ver` | دالة |
 | `منصة_إصدار` | `platform.version` | دالة |
 | `منصة_البناء` | `sysconfig.get_platform` | دالة |
 | `منصة_بايثون_تنفيذ` | `platform.python_implementation` | دالة |
@@ -533,13 +508,11 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `نفّذ_تخصيص_المستخدم` | `site.execusercustomize` | دالة |
 | `نفّذ_تخصيص_الموقع` | `site.execsitecustomize` | دالة |
 | `نقطة` | `ctypes.wintypes.POINT` | دالة |
-| `نوع_اسم_مستعار_نوع` | `typing.TypeAliasType` | دالة |
 | `نوع_دالة_c` | `ctypes.CFUNCTYPE` | دالة |
 | `نوع_دالة_بايثون` | `ctypes.PYFUNCTYPE` | دالة |
 | `نوع_متغير` | `typing.TypeVar` | دالة |
 | `نوع_متغير_صف` | `typing.TypeVarTuple` | دالة |
 | `هو_بايثون_ابنِ` | `sysconfig.is_python_build` | دالة |
-| `هو_بروتوكول` | `typing.is_protocol` | دالة |
 | `هو_بيانات` | `pydoc.isdata` | دالة |
 | `هو_صنف_بيانات` | `dataclasses.is_dataclass` | دالة |
 | `هو_قاموس_مُنوَّع` | `typing.is_typeddict` | دالة |

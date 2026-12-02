@@ -87,16 +87,12 @@ SYS_FUNCS = {
     # === ctypes ===
     "C_بايت": "ctypes.c_byte",
     "C_حرف": "ctypes.c_char",
-    "C_حقل": "ctypes.CField",
     "C_صحيح_غير_سالب": "ctypes.c_uint",
     "C_عائم": "ctypes.c_float",
-    "C_عائم_مركّب": "ctypes.c_float_complex",
     "C_عائم_مضاعف": "ctypes.c_longdouble",
-    "C_عائم_مضاعف_مركّب": "ctypes.c_longdouble_complex",
     "C_محرف_عريض": "ctypes.c_wchar",
     "C_محرف_عريض_P": "ctypes.c_wchar_p",
     "C_مزدوج": "ctypes.c_double",
-    "C_مزدوج_مركّب": "ctypes.c_double_complex",
     "C_منطقي": "ctypes.c_bool",
     # === pydoc ===
     "HTML_تمثيل": "pydoc.HTMLRepr",
@@ -146,7 +142,6 @@ SYS_FUNCS = {
     # === multiprocessing ===
     "أب_عالج": "multiprocessing.parent_process",
     # === platform ===
-    "أبطِل_ذاكرة_مؤقتة": "platform.invalidate_caches",
     # === fileinput ===
     # === readline ===
     "أدخل_نص": "readline.insert_text",
@@ -200,7 +195,6 @@ SYS_FUNCS = {
     "أنبوب": "multiprocessing.Pipe",
     # === pydoc ===
     # === platform ===
-    "أندرويد_إصدار": "platform.AndroidVer",
     # === venv ===
     "أنشئ": "venv.create",
     # === unittest ===
@@ -220,7 +214,6 @@ SYS_FUNCS = {
     "إدخال_إخراج": "typing.IO",
     # === io ===
     # === platform ===
-    "إدخال_إخراج_إصدار": "platform.ios_ver",
     # === io ===
     # === fileinput ===
     # === signal ===
@@ -239,8 +232,6 @@ SYS_FUNCS = {
     # === multiprocessing ===
     "اتصال_غلاف": "multiprocessing.connection.ConnectionWrapper",
     # === tty ===
-    "اجعل_تفعيل_حرفي": "tty.cfmakecbreak",
-    "اجعل_خام": "tty.cfmakeraw",
     # === site ===
     "احذف_المسارات_المكررة": "site.removeduppaths",
     # === pydoc ===
@@ -250,7 +241,6 @@ SYS_FUNCS = {
     # === unittest ===
     "احذف_معالج": "unittest.removeHandler",
     # === types ===
-    "احصل_أصلي_أسس": "types.get_original_bases",
     # === typing ===
     "احصل_إثقال": "typing.get_overloads",
     # === sysconfig ===
@@ -268,7 +258,6 @@ SYS_FUNCS = {
     # === readline ===
     "احصل_بداية_الفهرس": "readline.get_begidx",
     # === typing ===
-    "احصل_بروتوكول_أعضاء": "typing.get_protocol_members",
     # === pkgutil ===
     "احصل_بيانات": "pkgutil.get_data",
     # === multiprocessing ===
@@ -316,7 +305,6 @@ SYS_FUNCS = {
     "احصل_على_معالج_الإشارة": "signal.getsignal",
     # === multiprocessing ===
     # === site ===
-    "احصل_على_ملف_السجل": "site.gethistoryfile",
     # === multiprocessing ===
     "احصل_كل_ابدأ_دوال": "multiprocessing.get_all_start_methods",
     # === sysconfig ===
@@ -331,8 +319,6 @@ SYS_FUNCS = {
     "احصل_مسجّل": "multiprocessing.get_logger",
     # === logging ===
     "احصل_مسجّل_صنف": "logging.getLoggerClass",
-    "احصل_معالج_أسماء": "logging.getHandlerNames",
-    "احصل_معالج_بواسطة_اسم": "logging.getHandlerByName",
     # === typing ===
     "احصل_معطيات": "typing.get_args",
     # === zipapp ===
@@ -485,9 +471,7 @@ SYS_FUNCS = {
     "تأكد_مستحيل": "typing.assert_never",
     # === ensurepip ===
     "تثبيت_pip_إصدار": "ensurepip.version",
-    "تثبيت_pip_سياق_فارغ": "ensurepip.nullcontext",
     # === typing ===
-    "تجاوز": "typing.override",
     # === unittest ===
     "تجاوز_اختبر": "unittest.SkipTest",
     # === pkgutil ===
@@ -510,8 +494,6 @@ SYS_FUNCS = {
     "تخزين_مؤقت_معالج": "logging.handlers.BufferingHandler",
     "تخزين_مؤقت_مُنسّق": "logging.BufferingFormatter",
     # === unittest ===
-    "ترابط_مزيج": "unittest.mock.ThreadingMixin",
-    "ترابط_وهمي": "unittest.mock.ThreadingMock",
     # === concurrent ===
     "تزامن_مستقبلات_غير_صالح_حالة_خطأ": "concurrent.futures.InvalidStateError",
     # === logging ===
@@ -534,7 +516,6 @@ SYS_FUNCS = {
     # === enum ===
     "تعداد_تحقق_2": "enum.verify",
     "تعداد_ثنائي": "enum.bin",
-    "تعداد_قاموس": "enum.EnumDict",
     # === pty ===
     "تفرّع": "pty.fork",
     # === multiprocessing ===
@@ -635,7 +616,6 @@ SYS_FUNCS = {
     "سجل_إلى_خطأ_قياسي": "multiprocessing.log_to_stderr",
     # === logging ===
     # === site ===
-    "سجّل_سطر_قراءة": "site.register_readline",
     # === logging ===
     # === unittest ===
     "سجّل_نتيجة": "unittest.registerResult",
@@ -710,7 +690,6 @@ SYS_FUNCS = {
     # === logging ===
     "عدم_معالج": "logging.NullHandler",
     # === ctypes ===
-    "عرض_ذاكرة_عند": "ctypes.memoryview_at",
     # === enum ===
     "عضو": "enum.member",
     "علامة_حدّ": "enum.FlagBoundary",
@@ -762,7 +741,6 @@ SYS_FUNCS = {
     "عيّن_مُكمل": "readline.set_completer",
     "عيّن_مُكمل_محددات": "readline.set_completer_delims",
     # === multiprocessing ===
-    "عيّن_وكيل": "multiprocessing.managers.SetProxy",
     # === io ===
     # === unittest ===
     "غير_صالح_مواصفة_خطأ": "unittest.mock.InvalidSpecError",
@@ -802,7 +780,6 @@ SYS_FUNCS = {
     "قيمة_مشتركة_2": "multiprocessing.Value",
     "قيمة_وكيل": "multiprocessing.managers.ValueProxy",
     # === typing ===
-    "قيّم_إلى_الأمام_مرجع": "typing.evaluate_forward_ref",
     # === io ===
     # === ctypes ===
     "كبير_ترتيب_البايتات_اتحاد": "ctypes.BigEndianUnion",
@@ -917,7 +894,6 @@ SYS_FUNCS = {
     "معمارية_الجهاز": "platform.machine",
     # === difflib ===
     # === concurrent ===
-    "مفسّر_مجموعة_منفّذ": "concurrent.futures.InterpreterPoolExecutor",
     # === multiprocessing ===
     "مقبس_عميل": "multiprocessing.connection.SocketClient",
     # === logging ===
@@ -955,7 +931,6 @@ SYS_FUNCS = {
     # === ctypes ===
     "ملف_وقت": "ctypes.wintypes.FILETIME",
     # === platform ===
-    "منصة_أندرويد_إصدار": "platform.android_ver",
     "منصة_إصدار": "platform.version",
     # === sysconfig ===
     "منصة_البناء": "sysconfig.get_platform",
@@ -1021,7 +996,6 @@ SYS_FUNCS = {
     # === ctypes ===
     "نقطة": "ctypes.wintypes.POINT",
     # === typing ===
-    "نوع_اسم_مستعار_نوع": "typing.TypeAliasType",
     # === ctypes ===
     "نوع_دالة_c": "ctypes.CFUNCTYPE",
     "نوع_دالة_بايثون": "ctypes.PYFUNCTYPE",
@@ -1031,7 +1005,6 @@ SYS_FUNCS = {
     # === sysconfig ===
     "هو_بايثون_ابنِ": "sysconfig.is_python_build",
     # === typing ===
-    "هو_بروتوكول": "typing.is_protocol",
     # === pydoc ===
     "هو_بيانات": "pydoc.isdata",
     # === dataclasses ===
@@ -3610,11 +3583,7 @@ SYS_CONSTS = {
     "F_احصل_على_القفل": "fcntl.F_GETLK",
     "F_احصل_على_القفل_64": "fcntl.F_GETLK64",
     "F_احصل_على_المالك": "fcntl.F_GETOWN",
-    "F_احصل_على_المالك_EX": "fcntl.F_GETOWN_EX",
     "F_احصل_على_الواصف": "fcntl.F_GETFD",
-    "F_المالك_PID": "fcntl.F_OWNER_PID",
-    "F_المالك_مجموعة_العمليات": "fcntl.F_OWNER_PGRP",
-    "F_المالك_معرف_الخيط": "fcntl.F_OWNER_TID",
     "F_عيّن_الأعلام": "fcntl.F_SETFL",
     "F_عيّن_الأنبوب_حجم": "fcntl.F_SETPIPE_SZ",
     "F_عيّن_الإشارة": "fcntl.F_SETSIG",
@@ -3624,7 +3593,6 @@ SYS_CONSTS = {
     "F_عيّن_القفل_وانتظر": "fcntl.F_SETLKW",
     "F_عيّن_القفل_وانتظر_64": "fcntl.F_SETLKW64",
     "F_عيّن_المالك": "fcntl.F_SETOWN",
-    "F_عيّن_المالك_EX": "fcntl.F_SETOWN_EX",
     "F_عيّن_الواصف": "fcntl.F_SETFD",
     "F_كرّر_الواصف": "fcntl.F_DUPFD",
     "F_كرّر_الواصف_أغلق_عند_التنفيذ": "fcntl.F_DUPFD_CLOEXEC",
@@ -3761,11 +3729,9 @@ SYS_CONSTS = {
     "UF_أضف_ذيلياً": "stat.UF_APPEND",
     "UF_بلا_تفريغ": "stat.UF_NODUMP",
     "UF_بلا_رابط": "stat.UF_NOUNLINK",
-    "UF_خزنة_بيانات": "stat.UF_DATAVAULT",
     "UF_غير_قابل_للتعديل": "stat.UF_IMMUTABLE",
     "UF_مضغوط": "stat.UF_COMPRESSED",
     "UF_معتم": "stat.UF_OPAQUE",
-    "UF_مُتتبَّع": "stat.UF_TRACKED",
     # === tty ===
     "رمز_VEOL": "tty.VEOL",
     "رمز_VEOL_2": "tty.VEOL2",
@@ -3850,21 +3816,16 @@ SYS_CONSTS = {
     "إبول_في": "select.EPOLLIN",
     # === stat ===
     "إحصاء_ملف_SF_أضف_ذيلياً": "stat.SF_APPEND",
-    "إحصاء_ملف_SF_بلا_بيانات": "stat.SF_DATALESS",
     "إحصاء_ملف_SF_بلا_رابط": "stat.SF_NOUNLINK",
-    "إحصاء_ملف_SF_رابط_نير": "stat.SF_FIRMLINK",
     "إحصاء_ملف_SF_غير_قابل_للتعديل": "stat.SF_IMMUTABLE",
-    "إحصاء_ملف_SF_قابل_للتعيين": "stat.SF_SETTABLE",
     "إحصاء_ملف_SF_لقطة": "stat.SF_SNAPSHOT",
     "إحصاء_ملف_SF_مؤرشَف": "stat.SF_ARCHIVED",
-    "إحصاء_ملف_SF_مقيّد": "stat.SF_RESTRICTED",
     "إحصاء_ملف_ST_GID": "stat.ST_GID",
     "إحصاء_ملف_ST_حجم": "stat.ST_SIZE",
     "إحصاء_ملف_ST_عدد_الروابط": "stat.ST_NLINK",
     "إحصاء_ملف_ST_وقت_الإنشاء": "stat.ST_CTIME",
     "إحصاء_ملف_ST_وقت_التعديل": "stat.ST_MTIME",
     "إحصاء_ملف_ST_وقت_الوصول": "stat.ST_ATIME",
-    "إحصاء_ملف_UF_قابل_للتعيين": "stat.UF_SETTABLE",
     "إحصاء_ملف_UF_مخفي": "stat.UF_HIDDEN",
     "إحصاء_ملف_سمة_أرشيف": "stat.FILE_ATTRIBUTE_ARCHIVE",
     "إحصاء_ملف_سمة_إعادة_تحليل_نقطة": "stat.FILE_ATTRIBUTE_REPARSE_POINT",
@@ -3977,7 +3938,6 @@ SYS_CONSTS = {
     # === errno ===
     "إعلان_خطأ": "errno.EADV",
     # === select ===
-    "إيقاظ_إبول": "select.EPOLLWAKEUP",
     # === tty ===
     "إيقاف_ثنائي": "tty.CSTOPB",
     # === pty ===
@@ -4006,8 +3966,6 @@ SYS_CONSTS = {
     "استطلاع_عدم_صلاحية": "select.POLLNVAL",
     "استطلع_خطأ": "select.POLLERR",
     # === fcntl ===
-    "استنساخ_ملف": "fcntl.FICLONE",
-    "استنساخ_نطاق": "fcntl.FICLONERANGE",
     # === logging ===
     "افتراضي_HTTP_تسجيل_منفذ": "logging.handlers.DEFAULT_HTTP_LOGGING_PORT",
     "افتراضي_TCP_تسجيل_منفذ": "logging.handlers.DEFAULT_TCP_LOGGING_PORT",
@@ -4026,7 +3984,6 @@ SYS_CONSTS = {
     # === filecmp ===
     "افتراضي_يتجاهل": "filecmp.DEFAULT_IGNORES",
     # === typing ===
-    "اقرأ_فقط": "typing.ReadOnly",
     # === fcntl ===
     "اقفل_EX": "fcntl.LOCK_EX",
     "اقفل_MAND": "fcntl.LOCK_MAND",
@@ -4099,7 +4056,6 @@ SYS_CONSTS = {
     # === tty ===
     "بلا_إفراغ": "tty.NOFLSH",
     # === typing ===
-    "بلا_افتراضي": "typing.NoDefault",
     # === tty ===
     "بلا_خرج_رج_السيارة": "tty.ONOCR",
     # === venv ===
@@ -4148,7 +4104,6 @@ SYS_CONSTS = {
     # === errno ===
     "تدفق_مكسور": "errno.ESTRPIPE",
     # === tty ===
-    "ترميز_يونيكود_8": "tty.IUTF8",
     # === concurrent ===
     "تزامن_مستقبلات_أول_استثناء": "concurrent.futures.FIRST_EXCEPTION",
     # === logging ===
@@ -4162,7 +4117,6 @@ SYS_CONSTS = {
     "تسلسل": "typing.Sequence",
     # === errno ===
     "تسلسل_بايت_غير_قانوني": "errno.EILSEQ",
-    "تسميم_аппаратي": "errno.EHWPOISON",
     # === multiprocessing ===
     "تصحيح_فرعي": "multiprocessing.SUBDEBUG",
     # === enum ===
@@ -4202,7 +4156,6 @@ SYS_CONSTS = {
     "حجم_التحكم_قناع": "tty.IOCSIZE_MASK",
     "حجم_المحارف": "tty.CSIZE",
     # === ctypes ===
-    "حجم_وقت_T": "ctypes.SIZEOF_TIME_T",
     # === resource ===
     "حد_المورد_أولوية_الحقيقي": "resource.RLIMIT_RTPRIO",
     "حد_المورد_أولوية_اللطف": "resource.RLIMIT_NICE",
@@ -4244,10 +4197,8 @@ SYS_CONSTS = {
     # === tty ===
     "خرج_سطر": "tty.ONLRET",
     # === mmap ===
-    "خريطة_32_بت": "mmap.MAP_32BIT",
     "خريطة_املأ": "mmap.MAP_POPULATE",
     "خريطة_امنع_الكتابة": "mmap.MAP_DENYWRITE",
-    "خريطة_بلا_حجز": "mmap.MAP_NORESERVE",
     "خريطة_خاص": "mmap.MAP_PRIVATE",
     # === typing ===
     "خريطة_عرض": "typing.MappingView",
@@ -4310,7 +4261,6 @@ SYS_CONSTS = {
     "سجل_النظام_UDP_منفذ": "logging.handlers.SYSLOG_UDP_PORT",
     "سجل_خيط": "logging.logThreads",
     "سجل_عالج": "logging.logProcesses",
-    "سجل_غير_متزامن_إدخال_إخراج_مهمة": "logging.logAsyncioTasks",
     "سجل_متعدد_معالجة": "logging.logMultiprocessing",
     # === unittest ===
     "سحري_دوال": "unittest.mock.magic_methods",
@@ -4321,7 +4271,6 @@ SYS_CONSTS = {
     "سرعة_الباود_إضافية": "tty.CBAUDEX",
     "سرعة_الباود_داخلية": "tty.CIBAUD",
     # === readline ===
-    "سطر_قراءة_خلفية": "readline.backend",
     # === typing ===
     "سلسل": "typing.Concatenate",
     "سلسلة_خريطة": "typing.ChainMap",
@@ -4797,7 +4746,6 @@ SYS_CONSTS = {
     "معالجات_إشارة_تجاهل": "signal.Handlers.SIG_IGN",
     # === tty ===
     "معالجة_الإخراج": "tty.OPOST",
-    "معالجة_خارجية": "tty.EXTPROC",
     # === errno ===
     "معامل_غير_صالح": "errno.EINVAL",
     # === typing ===
@@ -4856,7 +4804,6 @@ SYS_CONSTS = {
     # === typing ===
     "نوع_حارس": "typing.TypeGuard",
     "نوع_فحص": "typing.TYPE_CHECKING",
-    "نوع_هو": "typing.TypeIs",
     # === errno ===
     "نوع_وسيط_خاطئ": "errno.EMEDIUMTYPE",
     "هو_اسم": "errno.EISNAM",
