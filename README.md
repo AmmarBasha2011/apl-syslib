@@ -2631,6 +2631,8 @@ pip install platform sysconfig site pkgutil runpy getopt signal select selectors
 | `ويندوز_32_ابحث_بيانات_w_FT_إنشاء_وقت` | `ftCreationTime` | خاصية |
 | `ويندوز_32_ابحث_بيانات_w_N_ملف_حجم_عالٍ` | `nFileSizeHigh` | خاصية |
 | `ويندوز_32_ابحث_بيانات_w_N_ملف_حجم_منخفض` | `nFileSizeLow` | خاصية |
+| `اختر_عدة` | `selectors.DefaultSelector` | دالة |
+| `عيّن_معالج_الإشارة` | `signal.signal` | دالة |
 
 ## الملفات
 

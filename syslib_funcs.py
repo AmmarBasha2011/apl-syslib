@@ -1041,6 +1041,8 @@ SYS_FUNCS = {
     "يدعم_مركّب": "typing.SupportsComplex",
     "يدعم_مطلق": "typing.SupportsAbs",
     # === contextlib ===
+    "اختر_عدة": "selectors.DefaultSelector",
+    "عيّن_معالج_الإشارة": "signal.signal",
 }
 
 
@@ -4871,10 +4873,9 @@ IMPORT_STATEMENT = "import platform, sysconfig, site, pkgutil, runpy, getopt, si
 
 SYS_HELP = [
     "# syslib — النظام والتشغيل والتشخيص (platform, signal, ctypes, unittest)",
-    "منصة() / معمارية_الجهاز()        - معلومات النظام",
+
     "عيّن_معالج_الإشارة(إشارة, معالج)  - معالجة الإشارات",
-    "بحث_نمطي(نمط)                  - بحث عن ملفات",
-    "عملية(هدف, حجج) / مجموعة_عمليات() - عمليات متعددة",
+
     "احصل_على_مسجّل(اسم) / سجّل_معلومة - التسجيل",
     "حالة_اختبار / حزمة_اختبارات        - الاختبارات",
     "مكتبات_خارجية.مكتبة_ديناميكية    - ctypes",
